@@ -6,14 +6,14 @@
       <div class="pb2__frame">
         <span class="pb2__word" aria-hidden="true">CONNECT</span>
         <div class="pb2__text">
-          <ol class="pbanner__crumbs reveal"><li><a href="index.html">Home</a></li><li aria-current="page">Integrations</li></ol>
-          <h1 class="reveal d-1">App <span class="serif scribble">Integrations<svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M14 42 C 8 14, 186 4, 192 34 C 198 62, 36 72, 12 46 C 2 34, 44 12, 124 10"/></svg></span></h1>
-          <p class="pb2__lead reveal d-2">Connect AI to the tools you already use. Sync customer data, trigger workflows, and automate actions across your entire software stack.</p>
+          <ol class="pbanner__crumbs reveal"><li><a href="index.php">Home</a></li><li aria-current="page">Integrations</li></ol>
+          <h1 class="reveal d-1">Connect your <span class="serif scribble">business tools<svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M14 42 C 8 14, 186 4, 192 34 C 198 62, 36 72, 12 46 C 2 34, 44 12, 124 10"/></svg></span></h1>
+          <p class="pb2__lead reveal d-2">Connect your existing applications, automate everyday tasks and keep your business systems working together.</p>
           <div class="pb2__buttons reveal d-3">
-            <a class="btn-x btn-x--accent" href="#directory">Browse Directory<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
-            <a class="btn-x btn-x--ghost" href="#request-form">Custom Connectors<span class="btn-x__icon"><i class="ic ic-arrow-right-linear" aria-hidden="true"></i></span></a>
+            <a class="btn-x btn-x--accent" href="#directory">Explore Integrations<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
+            <a class="btn-x btn-x--ghost" href="#request-form">Request an Integration<span class="btn-x__icon"><i class="ic ic-arrow-right-linear" aria-hidden="true"></i></span></a>
           </div>
-          <div class="pb2__trust reveal d-3"><span class="hero-s__faces" aria-hidden="true"><img src="assets/images/team-2.jpg" alt="Team member portrait"><img src="assets/images/team-3.jpg" alt="Team member portrait"><img src="assets/images/team-4.jpg" alt="Team member portrait"></span><span><span class="stars" aria-hidden="true">★★★★★</span> <b>100+</b> connectors live &amp; verified</span></div>
+          <div class="pb2__trust reveal d-3"><span class="hero-s__faces" aria-hidden="true"><img src="assets/images/essential-profile-2.jpg" alt="Illustrative portrait"><img src="assets/images/essential-profile-4.jpg" alt="Illustrative portrait"><img src="assets/images/essential-profile-6.jpg" alt="Illustrative portrait"></span><span><span class="stars" aria-hidden="true">✦</span> <b>UK-based</b> · Here to help</span></div>
         </div>
         <div class="pbv pbv--plug reveal d-2" aria-hidden="true">
           <svg class="plug__wires" viewBox="0 0 300 300"><path d="M150 150 L50 50 M150 150 L150 50 M150 150 L250 50 M150 150 L50 150 M150 150 L250 150 M150 150 L50 250 M150 150 L150 250 M150 150 L250 250"/></svg>
@@ -22,67 +22,27 @@
             <span class="plug__tile"><i class="ic ic-letter-linear"></i><small>Email</small></span>
             <span class="plug__tile"><i class="ic ic-card-linear"></i><small>Payments</small></span>
             <span class="plug__tile"><i class="ic ic-calendar-linear"></i><small>Calendar</small></span>
-            <span class="plug__core"><i class="ic ic-cpu-linear"></i><b>Automara</b></span>
+            <span class="plug__core"><i class="ic ic-cpu-linear"></i><b>SaveHours</b></span>
             <span class="plug__tile"><i class="ic ic-chat-round-dots-linear"></i><small>Chat</small></span>
             <span class="plug__tile"><i class="ic ic-database-linear"></i><small>Database</small></span>
             <span class="plug__tile"><i class="ic ic-cart-large-2-linear"></i><small>Store</small></span>
             <span class="plug__tile"><i class="ic ic-document-text-linear"></i><small>Docs</small></span>
           </div>
-          <div class="plug__count"><b>48,920</b>events synced today</div>
+          <div class="plug__count"><b>8</b>example connection types</div>
         </div>
       </div>
     </section>
     <!-- ===== Page Banner Section End ===== -->
-
-    <!-- ===== How It Connects Section Start ===== -->
-    <section class="sec" id="how-it-connects">
-      <div class="wrap">
-        <div class="sec-head sec-head--center reveal">
-          <span class="eyebrow">How it connects</span>
-          <h2>Your tools in, <span class="serif">finished work out</span></h2>
-          <p>An event in one tool wakes up your agent. It reads, decides and updates every other tool, in seconds.</p>
-        </div>
-        <div class="iflow reveal">
-          <div class="iflow__col iflow__col--in">
-            <span class="iflow__label">When this happens</span>
-            <div class="iflow__node"><span class="iflow__ico"><i class="ic ic-letter-linear" aria-hidden="true"></i></span><span><b>New email</b>Mail Hub</span></div>
-            <div class="iflow__node"><span class="iflow__ico"><i class="ic ic-document-text-linear" aria-hidden="true"></i></span><span><b>Form filled in</b>Form Builder</span></div>
-            <div class="iflow__node"><span class="iflow__ico"><i class="ic ic-card-linear" aria-hidden="true"></i></span><span><b>Payment received</b>Pay Flow</span></div>
-          </div>
-          <div class="iflow__hub">
-            <span class="iflow__ring" aria-hidden="true"></span>
-            <span class="iflow__ring iflow__ring--2" aria-hidden="true"></span>
-            <div class="iflow__core">
-              <span class="iflow__mark"><i class="ic ic-cpu-linear" aria-hidden="true"></i></span>
-              <b>Automara agent</b>
-              <ul><li>Reads</li><li>Decides</li><li>Acts</li></ul>
-            </div>
-          </div>
-          <div class="iflow__col iflow__col--out">
-            <span class="iflow__label">Your agent does this</span>
-            <div class="iflow__node"><span class="iflow__ico"><i class="ic ic-users-group-two-rounded-linear" aria-hidden="true"></i></span><span><b>Updates the CRM</b>CRM Connect</span><i class="ic ic-check-circle-bold iflow__ok" aria-hidden="true"></i></div>
-            <div class="iflow__node"><span class="iflow__ico"><i class="ic ic-bill-list-linear" aria-hidden="true"></i></span><span><b>Sends the invoice</b>Pay Flow</span><i class="ic ic-check-circle-bold iflow__ok" aria-hidden="true"></i></div>
-            <div class="iflow__node"><span class="iflow__ico"><i class="ic ic-chat-round-dots-linear" aria-hidden="true"></i></span><span><b>Tells your team</b>Team Chat</span><i class="ic ic-check-circle-bold iflow__ok" aria-hidden="true"></i></div>
-          </div>
-        </div>
-        <ol class="isteps">
-          <li class="reveal"><span>01</span><div><b>Connect</b>Sign in to your tool once. No passwords are stored.</div><em>2 min</em></li>
-          <li class="reveal d-1"><span>02</span><div><b>Map your fields</b>We match your data so nothing is lost on the way.</div><em>1 day</em></li>
-          <li class="reveal d-2"><span>03</span><div><b>Go live</b>We test with real examples, then switch it on.</div><em>1 week</em></li>
-        </ol>
-      </div>
-    </section>
-    <!-- ===== How It Connects Section End ===== -->
 
     <!-- ===== Integration Directory Section Start ===== -->
     <section class="sec" id="directory">
       <div class="wrap">
         <div class="sec-head">
           <div class="reveal">
-            <span class="eyebrow">Integration Catalog</span>
-            <h2>Find your <span class="serif">tools</span></h2>
+            <span class="eyebrow">Integration Directory</span>
+            <h2>Explore <span class="serif">your tools</span></h2>
           </div>
-          <p class="reveal d-1">Search or filter by category. Every connector below is built, tested and supported by our team.</p>
+          <p class="reveal d-1">Explore platforms we can assess for custom integration projects. Availability depends on your requirements, account access and supported APIs.</p>
         </div>
 
         <!-- Filter & Search Toolbar -->
@@ -98,236 +58,236 @@
             <button class="cat-tab" type="button" data-filter="crm" aria-pressed="false">CRM</button>
             <button class="cat-tab" type="button" data-filter="email" aria-pressed="false">Email</button>
             <button class="cat-tab" type="button" data-filter="comm" aria-pressed="false">Communication</button>
-            <button class="cat-tab" type="button" data-filter="payments" aria-pressed="false">Payments</button>
-            <button class="cat-tab" type="button" data-filter="productivity" aria-pressed="false">Productivity</button>
-            <button class="cat-tab" type="button" data-filter="databases" aria-pressed="false">Databases</button>
+            <button class="cat-tab" type="button" data-filter="payments" aria-pressed="false">Finance</button>
+            <button class="cat-tab" type="button" data-filter="productivity" aria-pressed="false">Productivity &amp; AI</button>
+            <button class="cat-tab" type="button" data-filter="databases" aria-pressed="false">Data &amp; Cloud</button>
             <button class="cat-tab" type="button" data-filter="ecommerce" aria-pressed="false">E-commerce</button>
           </div>
         </div>
 
         <!-- 16 Integration Cards Grid -->
         <div class="integ-grid" id="integGrid">
-          <!-- 1. CRM Connect -->
+          <!-- 1. ERPNext -->
           <article class="icard reveal" data-tags="crm">
             <div class="icard__top">
-              <span class="icard__icon"><i class="ic ic-users-group-two-rounded-linear" aria-hidden="true"></i></span>
-              <span class="icard__cat">CRM</span>
+              <span class="icard__icon"><i class="ic ic-buildings-2-linear" aria-hidden="true"></i></span>
+              <span class="icard__cat">CRM &amp; ERP</span>
             </div>
-            <h3>CRM Connect</h3>
-            <p>Sync leads and contacts automatically across pipelines with zero manual data entry.</p>
+            <h3>ERPNext</h3>
+            <p>Connect customer records, invoices, stock and orders with your existing business tools.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Realtime</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> CRM &amp; ERP</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 2. Mail Hub -->
+          <!-- 2. Gmail &amp; Outlook -->
           <article class="icard reveal d-1" data-tags="email">
             <div class="icard__top">
               <span class="icard__icon"><i class="ic ic-letter-linear" aria-hidden="true"></i></span>
               <span class="icard__cat">Email</span>
             </div>
-            <h3>Mail Hub</h3>
-            <p>Send, track, and draft personalized follow-up emails triggered by lead actions.</p>
+            <h3>Gmail &amp; Outlook</h3>
+            <p>Link business email with enquiry management, reminders and customer follow-ups.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Automated</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Email workflows</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 3. Team Chat -->
+          <!-- 3. Slack &amp; Microsoft Teams -->
           <article class="icard reveal d-2" data-tags="comm">
             <div class="icard__top">
               <span class="icard__icon"><i class="ic ic-chat-round-dots-linear" aria-hidden="true"></i></span>
               <span class="icard__cat">Communication</span>
             </div>
-            <h3>Team Chat</h3>
-            <p>Get instant notifications and send commands directly to AI agents from your channels.</p>
+            <h3>Slack &amp; Microsoft Teams</h3>
+            <p>Send useful business updates, alerts and task notifications to your team channels.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Instant</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Team alerts</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 4. Pay Flow -->
+          <!-- 4. Stripe &amp; PayPal -->
           <article class="icard reveal d-3" data-tags="payments">
             <div class="icard__top">
               <span class="icard__icon"><i class="ic ic-card-linear" aria-hidden="true"></i></span>
-              <span class="icard__cat">Payments</span>
+              <span class="icard__cat">Finance</span>
             </div>
-            <h3>Pay Flow</h3>
-            <p>Automate invoice creation, subscription billing updates, and payment reconciliation.</p>
+            <h3>Stripe &amp; PayPal</h3>
+            <p>Connect supported payment events with your order, accounting and customer systems.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Encrypted</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Payments</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 5. Cloud Sheets -->
-          <article class="icard reveal" data-tags="productivity">
+          <!-- 5. Xero &amp; QuickBooks -->
+          <article class="icard reveal" data-tags="payments">
             <div class="icard__top">
               <span class="icard__icon"><i class="ic ic-chart-square-linear" aria-hidden="true"></i></span>
-              <span class="icard__cat">Productivity</span>
+              <span class="icard__cat">Finance</span>
             </div>
-            <h3>Cloud Sheets</h3>
-            <p>Update spreadsheets in real time with fresh sales numbers, lead lists, and metrics.</p>
+            <h3>Xero &amp; QuickBooks</h3>
+            <p>Explore connections for invoices, customer records and finance workflows.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> 2-Way Sync</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Accounting</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 6. Calendar Sync -->
+          <!-- 6. Google Workspace &amp; Microsoft 365 -->
           <article class="icard reveal d-1" data-tags="productivity">
             <div class="icard__top">
-              <span class="icard__icon"><i class="ic ic-calendar-date-linear" aria-hidden="true"></i></span>
+              <span class="icard__icon"><i class="ic ic-clipboard-list-linear" aria-hidden="true"></i></span>
               <span class="icard__cat">Productivity</span>
             </div>
-            <h3>Calendar Sync</h3>
-            <p>Book meetings automatically, resolve scheduling conflicts, and generate video links.</p>
+            <h3>Google Workspace &amp; Microsoft 365</h3>
+            <p>Connect documents, spreadsheets and business productivity tools to everyday workflows.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Live Slots</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Office tools</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 7. Data Base -->
+          <!-- 7. MySQL &amp; PostgreSQL -->
           <article class="icard reveal d-2" data-tags="databases">
             <div class="icard__top">
               <span class="icard__icon"><i class="ic ic-database-linear" aria-hidden="true"></i></span>
               <span class="icard__cat">Databases</span>
             </div>
-            <h3>Data Base</h3>
-            <p>Store, query, and vectorize your business data for contextual AI agent decision-making.</p>
+            <h3>MySQL &amp; PostgreSQL</h3>
+            <p>Develop authorised data connections between your applications and business databases.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> High IOPS</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Data integration</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 8. Shop Connect -->
+          <!-- 8. Shopify &amp; WooCommerce -->
           <article class="icard reveal d-3" data-tags="ecommerce">
             <div class="icard__top">
               <span class="icard__icon"><i class="ic ic-bag-4-linear" aria-hidden="true"></i></span>
               <span class="icard__cat">E-commerce</span>
             </div>
-            <h3>Shop Connect</h3>
-            <p>Automate order fulfillment, stock alerts, returns handling, and tracking emails.</p>
+            <h3>Shopify &amp; WooCommerce</h3>
+            <p>Link online shop workflows with stock, orders and customer management systems.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Live Feeds</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Online stores</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 9. Form Builder -->
+          <!-- 9. n8n, Zapier &amp; Make -->
           <article class="icard reveal" data-tags="productivity">
             <div class="icard__top">
-              <span class="icard__icon"><i class="ic ic-document-add-linear" aria-hidden="true"></i></span>
-              <span class="icard__cat">Productivity</span>
+              <span class="icard__icon"><i class="ic ic-routing-2-linear" aria-hidden="true"></i></span>
+              <span class="icard__cat">Automation</span>
             </div>
-            <h3>Form Builder</h3>
-            <p>Capture leads from web forms and instantly trigger intelligent qualification pipelines.</p>
+            <h3>n8n, Zapier &amp; Make</h3>
+            <p>Connect compatible applications and automate routine tasks across your business.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Webhooks</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Workflows</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 10. Cloud Storage -->
-          <article class="icard reveal d-1" data-tags="productivity">
+          <!-- 10. Google Drive &amp; OneDrive -->
+          <article class="icard reveal d-1" data-tags="databases">
             <div class="icard__top">
               <span class="icard__icon"><i class="ic ic-cloud-linear" aria-hidden="true"></i></span>
-              <span class="icard__cat">Productivity</span>
+              <span class="icard__cat">Cloud storage</span>
             </div>
-            <h3>Cloud Storage</h3>
-            <p>Organize, classify, and archive generated documents, contracts, and receipts automatically.</p>
+            <h3>Google Drive &amp; OneDrive</h3>
+            <p>Explore approved file transfers, document organisation and connected business workflows.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Encrypted</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> File sharing</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 11. SMS Gateway -->
+          <!-- 11. WhatsApp &amp; SMS -->
           <article class="icard reveal d-2" data-tags="comm">
             <div class="icard__top">
               <span class="icard__icon"><i class="ic ic-chat-line-linear" aria-hidden="true"></i></span>
               <span class="icard__cat">Communication</span>
             </div>
-            <h3>SMS Gateway</h3>
-            <p>Send transactional text alerts, appointment confirmations, and two-way mobile follow-ups.</p>
+            <h3>WhatsApp &amp; SMS</h3>
+            <p>Plan messaging integrations for customer enquiries, updates and appointment reminders.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> 99.9% Delivery</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Messaging</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 12. Custom API -->
+          <!-- 12. REST APIs &amp; Webhooks -->
           <article class="icard reveal d-3" data-tags="databases">
             <div class="icard__top">
               <span class="icard__icon"><i class="ic ic-code-square-linear" aria-hidden="true"></i></span>
-              <span class="icard__cat">Databases</span>
+              <span class="icard__cat">APIs</span>
             </div>
-            <h3>Custom API</h3>
-            <p>Connect any proprietary tool, legacy software, or private web service with our open SDK.</p>
+            <h3>REST APIs &amp; Webhooks</h3>
+            <p>Build tailored connections for compatible software through APIs and event notifications.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> REST / JSON</span>
-              <a class="link-x" href="#request-form">Request <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Custom integration</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 13. Ticket Desk -->
+          <!-- 13. HubSpot &amp; Salesforce -->
           <article class="icard reveal" data-tags="crm">
             <div class="icard__top">
-              <span class="icard__icon"><i class="ic ic-headphones-round-linear" aria-hidden="true"></i></span>
+              <span class="icard__icon"><i class="ic ic-users-group-two-rounded-linear" aria-hidden="true"></i></span>
               <span class="icard__cat">CRM</span>
             </div>
-            <h3>Ticket Desk</h3>
-            <p>Auto-triage support tickets, draft intelligent resolutions, and escalate urgent issues.</p>
+            <h3>HubSpot &amp; Salesforce</h3>
+            <p>Connect lead and customer workflows with the other applications your business uses.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> 24/7 Triage</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Sales workflows</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 14. Voice Relay -->
-          <article class="icard reveal d-1" data-tags="comm">
+          <!-- 14. OpenAI, Claude &amp; Gemini -->
+          <article class="icard reveal d-1" data-tags="productivity">
             <div class="icard__top">
-              <span class="icard__icon"><i class="ic ic-microphone-3-linear" aria-hidden="true"></i></span>
-              <span class="icard__cat">Communication</span>
+              <span class="icard__icon"><i class="ic ic-cpu-linear" aria-hidden="true"></i></span>
+              <span class="icard__cat">Artificial intelligence</span>
             </div>
-            <h3>Voice Relay</h3>
-            <p>Connect phone lines, SIP trunks, and call centers to ultra-low latency voice agents.</p>
+            <h3>OpenAI, Claude &amp; Gemini</h3>
+            <p>Explore AI-powered features for business assistants, document processing and automation.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> &lt; 350ms</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> AI solutions</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 15. Analytics Pro -->
+          <!-- 15. Google &amp; Outlook Calendar -->
           <article class="icard reveal d-2" data-tags="productivity">
             <div class="icard__top">
-              <span class="icard__icon"><i class="ic ic-pie-chart-2-linear" aria-hidden="true"></i></span>
+              <span class="icard__icon"><i class="ic ic-calendar-date-linear" aria-hidden="true"></i></span>
               <span class="icard__cat">Productivity</span>
             </div>
-            <h3>Analytics Pro</h3>
-            <p>Stream real-time automation KPIs, task execution logs, and executive metric summaries.</p>
+            <h3>Google &amp; Outlook Calendar</h3>
+            <p>Connect suitable calendars with bookings, reminders and appointment workflows.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Live Feed</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Scheduling</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
 
-          <!-- 16. Enterprise ERP -->
+          <!-- 16. AWS &amp; Microsoft Azure -->
           <article class="icard reveal d-3" data-tags="databases">
             <div class="icard__top">
-              <span class="icard__icon"><i class="ic ic-buildings-2-linear" aria-hidden="true"></i></span>
-              <span class="icard__cat">Databases</span>
+              <span class="icard__icon"><i class="ic ic-cloud-linear" aria-hidden="true"></i></span>
+              <span class="icard__cat">Cloud platforms</span>
             </div>
-            <h3>Enterprise ERP</h3>
-            <p>Synchronize inventory ledgers, purchase orders, vendor invoices, and compliance audits.</p>
+            <h3>AWS &amp; Microsoft Azure</h3>
+            <p>Plan cloud connections and infrastructure for your business applications and integrations.</p>
             <div class="icard__foot">
-              <span class="icard__status"><span class="dot"></span> Certified</span>
-              <a class="link-x" href="contact.html">Connect <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
+              <span class="icard__status"><span class="dot"></span> Cloud services</span>
+              <a class="link-x" href="#request-form">Request Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
             </div>
           </article>
         </div>
@@ -341,56 +301,36 @@
         <div class="devband reveal">
           <div class="devband__text">
             <span class="eyebrow">Custom connectors</span>
-            <h2>Don’t see your tool? <span class="serif">We’ll build it.</span></h2>
-            <p>In-house database, older system or a niche app: if it has an API, a file export or a web page, we can connect it. Most custom connectors are ready in 1–2 weeks.</p>
-            <div class="api-term devband__term" role="group" aria-label="Example API request">
-              <div class="api-term__head">
-                <i></i><i></i><i></i>
-                <span>POST /v2/agents/trigger</span>
-              </div>
-              <pre><code><span class="kw">curl</span> -X POST https://api.automara.ai/v2/workflows \
-  -H <span class="str">"Authorization: Bearer aut_live_92f8..."</span> \
-  -d '{ <span class="kw">"agent"</span>: <span class="str">"lead_qualifier"</span>,
-        <span class="kw">"source"</span>: <span class="str">"your_tool"</span> }'
-
-<span class="num">200 OK</span> · <span class="str">18ms</span></code></pre>
-            </div>
+            <h2>Ready to <span class="serif">connect your tools?</span></h2>
+            <p>Tell us which systems you want to connect and the task you want to simplify. We’ll review the requirements and suggest the next steps.</p>
+            <a class="link-x" href="service-ai-analytics-reporting.php">API &amp; System Integration <i class="ic ic-arrow-right-linear" aria-hidden="true"></i></a>
           </div>
           <div class="form-card devband__form">
             <h3>Request an integration</h3>
-            <p>Tell us the tool and what you want it to do. We reply within two business days.</p>
-            <form action="contact.php" method="post" data-ajax novalidate>
+            <p>Tell us which tools you use and what you would like to connect. We’ll review your requirements.</p>
+            <form action="contact.php" method="post" data-ajax>
               <input type="hidden" name="form_name" value="Integration Request">
               <div class="form-row">
                 <div class="form-group">
-                  <label for="reqName">Your name *</label>
-                  <input class="form-control" type="text" id="reqName" name="name" placeholder="Alex Morgan" autocomplete="name" required>
+                  <label for="reqName">Full name *</label>
+                  <input class="form-control" type="text" id="reqName" name="name" placeholder="Your name" autocomplete="name" maxlength="120" required>
                 </div>
                 <div class="form-group">
-                  <label for="reqEmail">Work email *</label>
-                  <input class="form-control" type="email" id="reqEmail" name="email" placeholder="alex@company.com" autocomplete="email" required>
-                </div>
-              </div>
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="reqTool">Tool name *</label>
-                  <input class="form-control" type="text" id="reqTool" name="tool_name" placeholder="e.g. our order system" required>
-                </div>
-                <div class="form-group">
-                  <label for="reqCategory">Category</label>
-                  <select class="form-select" id="reqCategory" name="category">
-                    <option value="" selected disabled>Choose a category</option>
-                    <option value="CRM">CRM &amp; sales</option>
-                    <option value="Finance">Finance &amp; ERP</option>
-                    <option value="Support">Customer support</option>
-                    <option value="Database">Database</option>
-                    <option value="Other">Something else</option>
-                  </select>
+                  <label for="reqEmail">Email address *</label>
+                  <input class="form-control" type="email" id="reqEmail" name="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
                 </div>
               </div>
               <div class="form-group">
-                <label for="reqDesc">What should your agent do with it? *</label>
-                <textarea class="form-control" id="reqDesc" name="message" rows="3" placeholder="For example: read new orders and update stock levels." required></textarea>
+                <label for="reqTool">Which tools do you want to connect? *</label>
+                <input class="form-control" type="text" id="reqTool" name="tool_name" placeholder="e.g. ERPNext and Stripe" maxlength="250" required>
+              </div>
+              <div class="form-group">
+                <label for="reqDesc">What should the integration do? *</label>
+                <textarea class="form-control" id="reqDesc" name="message" rows="3" placeholder="For example: update stock when an order is placed." maxlength="3000" required></textarea>
+              </div>
+              <div class="form-check">
+                <input type="checkbox" id="integrationPrivacy" name="privacy_agree" value="1" required>
+                <label for="integrationPrivacy">I have read the <a href="privacy.php">Privacy Policy</a>.</label>
               </div>
               <button class="btn-x btn-x--accent" type="submit">Send Request<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></button>
               <p class="form-msg" data-form-msg aria-live="polite"></p>
@@ -401,51 +341,6 @@
     </section>
     <!-- ===== Custom Integration Section End ===== -->
 
-    <!-- ===== Shared CTA Section Start ===== -->
-    <section class="sec pt-0">
-      <div class="wrap">
-        <div class="cta2 reveal">
-          <span class="cta2__word" aria-hidden="true">CONNECT</span>
-          <div class="cta2__main">
-            <span class="cta2__kicker"><span class="dot" aria-hidden="true"></span>Rapid setup in days</span>
-            <h2>Ready to connect your tools?</h2>
-            <p>Our automation architects will inspect your current software stack and design zero-downtime connectors on a free 30-minute call.</p>
-            <div class="cta2__actions">
-              <a class="btn-x btn-x--accent" href="book-call.html">Book Strategy Call<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
-              <a class="cta2__link" href="contact.html"><i class="ic ic-letter-linear" aria-hidden="true"></i>Contact Support</a>
-            </div>
-            <ul class="cta2__perks">
-              <li><i class="ic ic-check-circle-bold" aria-hidden="true"></i>No code changes required</li>
-              <li><i class="ic ic-check-circle-bold" aria-hidden="true"></i>Zero data migration needed</li>
-              <li><i class="ic ic-check-circle-bold" aria-hidden="true"></i>Full rollback safety</li>
-            </ul>
-          </div>
-          <div class="cta2__side">
-            <div class="cta2__chat" aria-hidden="true">
-              <div class="cta2__chat-head"><span class="person__av av-b">ER</span><span><b>Ethan Ross · Automation Lead</b><span class="cta2__online"><span class="dot"></span>Online · Automara Team</span></span></div>
-              <p class="cta2__msg">Wondering how fast we can hook into your existing CRM?</p>
-              <p class="cta2__msg cta2__msg--me">Yes, we need lead syncing live by Friday.</p>
-              <p class="cta2__msg">Our native connectors deploy in under 48 hours with full test coverage.</p>
-              <span class="cta2__typing"><i></i><i></i><i></i></span>
-            </div>
-            <a class="spin-badge cta2__badge" href="book-call.html" aria-label="Book a free call">
-              <svg viewBox="0 0 128 128" aria-hidden="true"><defs><path id="ctaBadge" d="M64,64 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text><textPath href="#ctaBadge">CONNECT YOUR APPS • CONNECT YOUR APPS • </textPath></text></svg>
-              <i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- ===== Shared CTA Section End ===== -->
-
-    <!-- ===== Big Marquee Start ===== -->
-    <a class="big-marquee" href="book-call.html" aria-label="Book a free strategy call">
-      <span class="marquee" aria-hidden="true">
-        <span class="marquee__track"><span>100+ native connectors</span><i class="ic ic-star-shine-bold"></i><span>Zero code required</span><i class="ic ic-star-shine-bold"></i><span>Realtime automation</span><i class="ic ic-star-shine-bold"></i></span>
-        <span class="marquee__track"><span>100+ native connectors</span><i class="ic ic-star-shine-bold"></i><span>Zero code required</span><i class="ic ic-star-shine-bold"></i><span>Realtime automation</span><i class="ic ic-star-shine-bold"></i></span>
-      </span>
-    </a>
-    <!-- ===== Big Marquee End ===== -->
   </main>
 
  <?php include 'footer.php'; ?>

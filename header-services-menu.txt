@@ -1,0 +1,15 @@
+          <li class="menu__drop">
+            <a class="menu__link" href="services.php">Services <i class="ic ic-alt-arrow-down-linear" aria-hidden="true"></i></a>
+            <div class="menu__sub menu__sub--list">
+              <a href="service-custom-ai-agents.php"><span class="menu__ico"><i class="ic ic-cpu-linear" aria-hidden="true"></i></span><span><b>AI &amp; Automation</b>Make everyday work smarter</span></a>
+              <a href="service-details.php"><span class="menu__ico"><i class="ic ic-routing-2-linear" aria-hidden="true"></i></span><span><b>Workflow Automation</b>Connect apps and automate tasks</span></a>
+              <a href="service-ai-chatbots.php"><span class="menu__ico"><i class="ic ic-chat-round-dots-linear" aria-hidden="true"></i></span><span><b>AI Chat &amp; Voice Agents</b>Automate enquiries and calls</span></a>
+              <a href="service-custom-ai-development.php"><span class="menu__ico"><i class="ic ic-code-square-linear" aria-hidden="true"></i></span><span><b>Software Development</b>Custom software for your business</span></a>
+              <a href="service-marketing-automation.php"><span class="menu__ico"><i class="ic ic-global-linear" aria-hidden="true"></i></span><span><b>Web Design &amp; Development</b>Modern, professional websites</span></a>
+              <a href="service-ai-voice-agents.php"><span class="menu__ico"><i class="ic ic-phone-calling-linear" aria-hidden="true"></i></span><span><b>Mobile App Development</b>iOS and Android applications</span></a>
+              <a href="service-document-processing.php"><span class="menu__ico"><i class="ic ic-shield-keyhole-linear" aria-hidden="true"></i></span><span><b>Cybersecurity</b>Protect your business and data</span></a>
+              <a href="service-crm-sales-automation.php"><span class="menu__ico"><i class="ic ic-users-group-rounded-linear" aria-hidden="true"></i></span><span><b>CRM &amp; ERP Solutions</b>Manage customers and operations</span></a>
+              <a href="service-ai-analytics-reporting.php"><span class="menu__ico"><i class="ic ic-plug-circle-linear" aria-hidden="true"></i></span><span><b>API &amp; System Integration</b>Connect your business systems</span></a>
+              <a href="services.php"><span class="menu__ico"><i class="ic ic-layers-linear" aria-hidden="true"></i></span><span><b>All Services</b>See the full service list</span></a>
+            </div>
+          </li>

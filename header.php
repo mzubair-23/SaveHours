@@ -1,10 +1,31 @@
-<!DOCTYPE php>
-<php lang="en">
+<?php
+$currentPage = strtolower(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'));
+$activeMenu = $currentPage;
+
+if (strpos($currentPage, 'service-') === 0) {
+    $activeMenu = 'services.php';
+}
+
+if (strpos($currentPage, 'job-') === 0) {
+    $activeMenu = 'careers.php';
+}
+
+if ($currentPage === 'book-call.php') {
+    $activeMenu = 'contact_us.php';
+}
+
+function menuActive($page, $activeMenu) {
+    return $page === $activeMenu ? ' is-active' : '';
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SaveHours - AI Automation Agency php Template. Custom AI agents and automated workflows for growing businesses.">
-  <title>SaveHours - AI Automation Agency php Template</title>
+  <meta name="description" content="SaveHours - AI, automation, software development and digital solutions that save you time.">
+  <title>SaveHours - Save Time. Work Smarter.</title>
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,61 +44,41 @@
         <span class="brand__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.5 12h4l5-5.5M11.5 12l5 5.5"/></svg></span>
         SaveHours
       </a>
+
       <nav class="menu" id="mainMenu" aria-label="Main navigation">
         <ul class="menu__list">
-          <!-- <li class="menu__drop"> -->
-            <a class="menu__link is-active" href="index.php" aria-current="page">Home </a>
-            <!-- <div class="menu__sub menu__sub--demos">
-              <a class="demo-pick" href="index.php"><span class="demo-pick__thumb demo-pick__thumb--1" aria-hidden="true"><i></i><i></i><i></i></span><b>Home 1</b><span>Automation Agency</span></a>
-              <a class="demo-pick" href="index-2.php"><span class="demo-pick__thumb demo-pick__thumb--2" aria-hidden="true"><i></i><i></i><i></i></span><b>Home 2</b><span>Chat &amp; Voice Agents</span></a>
-              <a class="demo-pick" href="index-3.php"><span class="demo-pick__thumb demo-pick__thumb--3" aria-hidden="true"><i></i><i></i><i></i></span><b>Home 3</b><span>AI Consulting</span></a>
-            </div> -->
-          <!-- </li> -->
-          <li><a class="menu__link" href="about.php">About</a></li>
+
+          <li><a class="menu__link<?= menuActive('index.php', $activeMenu) ?>" href="index.php">Home</a></li>
+
+          <li><a class="menu__link<?= menuActive('about.php', $activeMenu) ?>" href="about.php">About</a></li>
+
           <li class="menu__drop">
-            <a class="menu__link" href="services.php">Services <i class="ic ic-alt-arrow-down-linear" aria-hidden="true"></i></a>
+            <a class="menu__link<?= menuActive('services.php', $activeMenu) ?>" href="services.php">Services <i class="ic ic-alt-arrow-down-linear" aria-hidden="true"></i></a>
             <div class="menu__sub menu__sub--list">
-              <a href="service-custom-ai-agents.php"><span class="menu__ico"><i class="ic ic-cpu-linear" aria-hidden="true"></i></span><span><b>Custom AI Agents</b>Agents that act inside your tools</span></a>
-              <a href="service-details.php"><span class="menu__ico"><i class="ic ic-routing-2-linear" aria-hidden="true"></i></span><span><b>Workflow Automation</b>Connect apps, remove copy-paste</span></a>
-              <a href="service-ai-chatbots.php"><span class="menu__ico"><i class="ic ic-chat-round-dots-linear" aria-hidden="true"></i></span><span><b>AI Chatbots</b>Turn visitors into leads</span></a>
-              <a href="service-ai-voice-agents.php"><span class="menu__ico"><i class="ic ic-microphone-3-linear" aria-hidden="true"></i></span><span><b>AI Voice Agents</b>Phone calls, bookings, support</span></a>
-              <a href="service-crm-sales-automation.php"><span class="menu__ico"><i class="ic ic-graph-up-linear" aria-hidden="true"></i></span><span><b>CRM &amp; Sales Automation</b>Score leads and follow up</span></a>
-              <a href="service-marketing-automation.php"><span class="menu__ico"><i class="ic ic-pen-new-square-linear" aria-hidden="true"></i></span><span><b>Marketing Automation</b>Content, emails and campaigns</span></a>
-              <a href="service-document-processing.php"><span class="menu__ico"><i class="ic ic-document-text-linear" aria-hidden="true"></i></span><span><b>Document Processing</b>Invoices, forms and PDFs</span></a>
-              <a href="service-ai-analytics-reporting.php"><span class="menu__ico"><i class="ic ic-pie-chart-2-linear" aria-hidden="true"></i></span><span><b>AI Analytics &amp; Reporting</b>Reports that write themselves</span></a>
-              <a href="service-custom-ai-development.php"><span class="menu__ico"><i class="ic ic-code-square-linear" aria-hidden="true"></i></span><span><b>Custom AI Development</b>Tailor-made AI tools</span></a>
-              <a href="services.php"><span class="menu__ico"><i class="ic ic-layers-linear" aria-hidden="true"></i></span><span><b>All Services</b>See the full service list</span></a>
+              <a href="service-custom-ai-agents.php"><span class="menu__ico"><i class="ic ic-cpu-linear" aria-hidden="true"></i></span><span><b>AI &amp; Automation</b>Make everyday work smarter</span></a>
+              <a href="service-details.php"><span class="menu__ico"><i class="ic ic-routing-2-linear" aria-hidden="true"></i></span><span><b>Workflow Automation</b>Connect apps and automate tasks</span></a>
+              <a href="service-ai-chatbots.php"><span class="menu__ico"><i class="ic ic-chat-round-dots-linear" aria-hidden="true"></i></span><span><b>AI Chat &amp; Voice Agents</b>Automate enquiries and calls</span></a>
+              <a href="service-custom-ai-development.php"><span class="menu__ico"><i class="ic ic-code-square-linear" aria-hidden="true"></i></span><span><b>Software Development</b>Custom software for your business</span></a>
+              <a href="service-marketing-automation.php"><span class="menu__ico"><i class="ic ic-pen-new-square-linear" aria-hidden="true"></i></span><span><b>Web Design &amp; Development</b>Modern, professional websites</span></a>
+              <a href="service-ai-voice-agents.php"><span class="menu__ico"><i class="ic ic-phone-calling-linear" aria-hidden="true"></i></span><span><b>Mobile App Development</b>iOS and Android applications</span></a>
+              <a href="service-document-processing.php"><span class="menu__ico"><i class="ic ic-shield-keyhole-linear" aria-hidden="true"></i></span><span><b>Cybersecurity</b>Protect your business and data</span></a>
+              <a href="service-crm-sales-automation.php"><span class="menu__ico"><i class="ic ic-graph-up-linear" aria-hidden="true"></i></span><span><b>CRM &amp; ERP Solutions</b>Manage customers and operations</span></a>
+              <a href="service-ai-analytics-reporting.php"><span class="menu__ico"><i class="ic ic-routing-2-linear" aria-hidden="true"></i></span><span><b>API &amp; System Integration</b>Connect your business systems</span></a>
+              <a href="services.php"><span class="menu__ico"><i class="ic ic-layers-linear" aria-hidden="true"></i></span><span><b>All Services</b>Explore everything we offer</span></a>
             </div>
           </li>
-          <!-- <li><a class="menu__link" href="use-cases.php">Use Cases</a></li>
-          <li><a class="menu__link" href="case-studies.php">Case Studies</a></li>
-          <li><a class="menu__link" href="pricing.php">Pricing</a></li> -->
-          <!-- <li class="menu__drop">
-            <a class="menu__link" href="team.php">Pages <i class="ic ic-alt-arrow-down-linear" aria-hidden="true"></i></a>
-            <div class="menu__sub menu__sub--list">
-              <a href="team.php"><span class="menu__ico"><i class="ic ic-users-group-rounded-linear" aria-hidden="true"></i></span><span><b>Our Team</b>Meet the people behind SaveHours</span></a>
-              <a href="how-it-works.php"><span class="menu__ico"><i class="ic ic-routing-2-linear" aria-hidden="true"></i></span><span><b>How It Works</b>5-step journey to automation</span></a>
-              <a href="integrations.php"><span class="menu__ico"><i class="ic ic-plug-circle-linear" aria-hidden="true"></i></span><span><b>Integrations</b>100+ tools connected</span></a>
-              <a href="book-call.php"><span class="menu__ico"><i class="ic ic-calendar-linear" aria-hidden="true"></i></span><span><b>Book Strategy Call</b>Free 30-min consultation</span></a>
-              <a href="faq.php"><span class="menu__ico"><i class="ic ic-question-circle-linear" aria-hidden="true"></i></span><span><b>FAQ</b>Answers to common questions</span></a>
-              
-              <a href="login.php"><span class="menu__ico"><i class="ic ic-login-3-linear" aria-hidden="true"></i></span><span><b>Login &amp; Sign Up</b>Client portal access</span></a>
-              <a href="coming-soon.php"><span class="menu__ico"><i class="ic ic-hourglass-linear" aria-hidden="true"></i></span><span><b>Coming Soon</b>Launch countdown page</span></a>
-              <a href="404.php"><span class="menu__ico"><i class="ic ic-danger-circle-linear" aria-hidden="true"></i></span><span><b>404 Page</b>A friendly lost-page design</span></a>
-              <a href="privacy.php"><span class="menu__ico"><i class="ic ic-shield-keyhole-linear" aria-hidden="true"></i></span><span><b>Privacy &amp; Terms</b>Legal pages</span></a>
-            </div>
-          </li> -->
-          
-          <li><a class="menu__link" href="Integrations.php">Integrations</a></li>
-          <li><a class="menu__link" href="careers.php">Careers</a></li>
-          
-          <!-- <li><a class="menu__link" href="blog.php">Blog</a></li> -->
-          
-          <li><a class="menu__link" href="contact_us.php">Contact Us</a></li>
+
+          <li><a class="menu__link<?= menuActive('integrations.php', $activeMenu) ?>" href="integrations.php">Integrations</a></li>
+
+          <li><a class="menu__link<?= menuActive('careers.php', $activeMenu) ?>" href="careers.php">Careers</a></li>
+
+          <li><a class="menu__link<?= menuActive('contact_us.php', $activeMenu) ?>" href="contact_us.php">Contact Us</a></li>
+
         </ul>
       </nav>
+
       <div class="site-header__actions">
-        <a class="btn-x btn-x--accent site-header__cta" href="contact_us.php">Let's &nbsp Connect<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
+        <a class="btn-x btn-x--accent site-header__cta" href="contact_us.php">Let's &nbsp; Connect<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
         <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="mainMenu" aria-expanded="false"><i class="ic ic-hamburger-menu-linear"></i></button>
       </div>
     </div>

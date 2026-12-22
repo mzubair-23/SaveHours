@@ -30,7 +30,7 @@
         <h1 class="reveal d-1" aria-label="Automate the work. Scale the business.">Simplify your <span class="serif word-rotate" data-words="work.|leads.|operations.|life." aria-hidden="true">work.</span><br><span class="grad-text">Make every hour count.</span></h1>
         <p class="lead-text reveal d-2">We deliver AI, software development and cybersecurity services, alongside innovative products that simplify everyday tasks, improve productivity and give you time back.</p>
         <div class="hero-cc__buttons reveal d-3">
-          <a class="btn-x btn-x--accent" href="contact.html">Explore Our Products<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
+          <a class="btn-x btn-x--accent" href="contact_us.php">Explore Our Products<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
           <a class="btn-x btn-x--ghost" href="#services">Explore Our Services<span class="btn-x__icon"><i class="ic ic-arrow-down-linear" aria-hidden="true"></i></span></a>
           <span class="doodle" aria-hidden="true"><svg viewBox="0 0 74 46"><path d="M70 6 C 52 30, 30 40, 8 36"/><path d="M18 28 L8 36 L19 42"/></svg><span>Response in 30-mins</span></span>
         </div>
@@ -497,7 +497,7 @@
             <li><span class="ico ico--c2"><i class="ic ic-card-linear" aria-hidden="true"></i></span>Payments &amp; Finance<b>12 apps</b></li>
             <li><span class="ico ico--c3"><i class="ic ic-database-linear" aria-hidden="true"></i></span>Data &amp; Custom APIs<b>40+ apps</b></li>
           </ul>
-          <a class="btn-x btn-x--accent" href="services.html">View All Integrations<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
+          <a class="btn-x btn-x--accent" href="services.php">View All Integrations<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
         </div>
         <div class="orbit reveal d-2" role="img" aria-label="SaveHours AI hub connected to CRM, email, calendar, payments, database, chat, cloud, sheets, e-commerce and custom API tools">
           <span class="orbit__ring orbit__ring--outer" aria-hidden="true"></span>
@@ -589,7 +589,7 @@
               <div><dt>Full-time roles freed</dt><dd data-roi-fte>0.8</dd></div>
             </dl>
             <div class="roi3__foot">
-              <a class="btn-x btn-x--accent" href="contact.html">Get My Custom Plan<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
+              <a class="btn-x btn-x--accent" href="contac_ust.php">Get My Custom Plan<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
               <span>Free 30-min call.<br>No commitment.</span>
             </div>
           </div>
@@ -681,7 +681,7 @@
                 <li><i class="ic ic-check-circle-bold" aria-hidden="true"></i>No lock-in contract</li>
               </ul>
             </div>
-            <a class="btn-x btn-x--accent" href="contact.html">Let's Connect<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
+            <a class="btn-x btn-x--accent" href="contact_us.php">Let's Connect<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
           </article>
         </div>
       </div>
@@ -692,20 +692,20 @@
     <section class="sec" id="testimonials">
       <div class="wrap">
         <div class="sec-head sec-head--center reveal">
-          <span class="eyebrow"><i class="ic ic-chat-round-like-linear" aria-hidden="true"></i>Testimonials</span>
-          <h2>What our <span class="serif grad-text">clients say</span></h2>
+          <span class="eyebrow"><i class="ic ic-chat-round-like-linear" aria-hidden="true"></i>Sample Testimonials</span>
+          <h2>Technology that makes <span class="serif grad-text">a difference</span></h2>
         </div>
       </div>
       <div class="marquee">
         <div class="marquee__track">
-          <figure class="quote m-0"><div class="quote__stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote class="quote__text">“SaveHours transformed our support. Our AI agent now resolves 70% of tickets instantly.”</blockquote><figcaption class="person"><span class="person__av av-a" aria-hidden="true">SM</span><span><span class="person__name">Sarah Mitchell</span><span class="person__role">Head of Support, Quantix</span></span></figcaption></figure>
-          <figure class="quote m-0"><div class="quote__stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote class="quote__text">“We cut onboarding time in half. The ROI was clear in the first month.”</blockquote><figcaption class="person"><span class="person__av av-b" aria-hidden="true">DC</span><span><span class="person__name">David Chen</span><span class="person__role">COO, Orbita</span></span></figcaption></figure>
-          <figure class="quote m-0"><div class="quote__stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote class="quote__text">“Professional, fast and truly expert in AI. Best investment we made this year.”</blockquote><figcaption class="person"><span class="person__av av-c" aria-hidden="true">ER</span><span><span class="person__name">Emma Rodriguez</span><span class="person__role">Founder, Lumencraft</span></span></figcaption></figure>
+          <figure class="quote m-0"><div class="quote__stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote class="quote__text">“SaveHours made our everyday operations simpler, helping us reduce repetitive tasks and focus on growing our business.”</blockquote><figcaption class="person"><span class="person__av av-a" aria-hidden="true">SM</span><span><span class="person__name">Sarah Mitchell</span><span class="person__role">Head of Support, Quantix</span></span></figcaption></figure>
+          <figure class="quote m-0"><div class="quote__stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote class="quote__text">“Their software solutions made managing our business easier, bringing everything together in one place.”</blockquote><figcaption class="person"><span class="person__av av-b" aria-hidden="true">DC</span><span><span class="person__name">David Chen</span><span class="person__role">COO, Orbita</span></span></figcaption></figure>
+          <figure class="quote m-0"><div class="quote__stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote class="quote__text">“Professional, knowledgeable and easy to work with. They understood our requirements and delivered a solution that made sense.”</blockquote><figcaption class="person"><span class="person__av av-c" aria-hidden="true">ER</span><span><span class="person__name">Emma Rodriguez</span><span class="person__role">Founder, Lumencraft</span></span></figcaption></figure>
         </div>
         <div class="marquee__track" aria-hidden="true">
-          <figure class="quote m-0"><div class="quote__stars">★★★★★</div><blockquote class="quote__text">“SaveHours transformed our support. Our AI agent now resolves 70% of tickets instantly.”</blockquote><figcaption class="person"><span class="person__av av-a">SM</span><span><span class="person__name">Sarah Mitchell</span><span class="person__role">Head of Support, Quantix</span></span></figcaption></figure>
-          <figure class="quote m-0"><div class="quote__stars">★★★★★</div><blockquote class="quote__text">“We cut onboarding time in half. The ROI was clear in the first month.”</blockquote><figcaption class="person"><span class="person__av av-b">DC</span><span><span class="person__name">David Chen</span><span class="person__role">COO, Orbita</span></span></figcaption></figure>
-          <figure class="quote m-0"><div class="quote__stars">★★★★★</div><blockquote class="quote__text">“Professional, fast and truly expert in AI. Best investment we made this year.”</blockquote><figcaption class="person"><span class="person__av av-c">ER</span><span><span class="person__name">Emma Rodriguez</span><span class="person__role">Founder, Lumencraft</span></span></figcaption></figure>
+          <figure class="quote m-0"><div class="quote__stars">★★★★★</div><blockquote class="quote__text">“SaveHours made our everyday operations simpler, helping us reduce repetitive tasks and focus on growing our business.”</blockquote><figcaption class="person"><span class="person__av av-a">SM</span><span><span class="person__name">Sarah Mitchell</span><span class="person__role">Head of Support, Quantix</span></span></figcaption></figure>
+          <figure class="quote m-0"><div class="quote__stars">★★★★★</div><blockquote class="quote__text">“Their software solutions made managing our business easier, bringing everything together in one place.”</blockquote><figcaption class="person"><span class="person__av av-b">DC</span><span><span class="person__name">David Chen</span><span class="person__role">COO, Orbita</span></span></figcaption></figure>
+          <figure class="quote m-0"><div class="quote__stars">★★★★★</div><blockquote class="quote__text">“Professional, knowledgeable and easy to work with. They understood our requirements and delivered a solution that made sense.”</blockquote><figcaption class="person"><span class="person__av av-c">ER</span><span><span class="person__name">Emma Rodriguez</span><span class="person__role">Founder, Lumencraft</span></span></figcaption></figure>
         </div>
       </div>
     </section>
@@ -726,7 +726,7 @@
               </div>
               <h3>Still have questions?</h3>
               <p>Talk to a real automation expert. Average reply time: 2 hours.</p>
-              <a class="btn-x btn-x--accent" href="contact.html">Ask a Question<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
+              <a class="btn-x btn-x--accent" href="contact_us.php">Ask a Question<span class="btn-x__icon"><i class="ic ic-arrow-right-up-linear" aria-hidden="true"></i></span></a>
             </div>
           </div>
           <div class="faq faq--cards reveal d-1">
@@ -749,20 +749,20 @@
             <span class="eyebrow"><i class="ic ic-document-text-linear" aria-hidden="true"></i>Blog</span>
             <h2>Latest insights on <span class="serif grad-text">AI &amp; automation</span></h2>
           </div>
-          <div class="reveal d-1"><a class="btn-x btn-x--ghost float-lg-end" href="blog.html">View All Posts<span class="btn-x__icon"><i class="ic ic-arrow-right-linear" aria-hidden="true"></i></span></a></div>
+          <div class="reveal d-1"><a class="btn-x btn-x--ghost float-lg-end" href="blog.php">View All Posts<span class="btn-x__icon"><i class="ic ic-arrow-right-linear" aria-hidden="true"></i></span></a></div>
         </div>
         <div class="posts">
-          <article class="reveal"><a class="post post--big" href="blog-details.html">
+          <article class="reveal"><a class="post post--big" href="blog-details.php">
             <div class="post__img"><img src="assets/images/ai-chip.jpg" alt="3D letters spelling AI" loading="lazy"><span class="pill">Automation</span></div>
             <p class="post__meta">Mar 12, 2026 · 6 min read</p>
             <h3>10 Business Tasks You Should Automate With AI in 2026</h3>
           </a></article>
-          <article class="reveal d-1"><a class="post" href="blog-ai-agents-vs-chatbots.html">
+          <article class="reveal d-1"><a class="post" href="blog-ai-agents-vs-chatbots.php">
             <div class="post__img"><img src="assets/images/hero-team.jpg" alt="Team working together on laptops around a table" loading="lazy"><span class="pill">AI Agents</span></div>
             <p class="post__meta">Feb 28, 2026 · 5 min read</p>
             <h3>AI Agents vs Chatbots: What's the Difference?</h3>
           </a></article>
-          <article class="reveal d-2"><a class="post" href="blog-roi-of-ai-automation.html">
+          <article class="reveal d-2"><a class="post" href="blog-roi-of-ai-automation.php">
             <div class="post__img"><img src="assets/images/ai-data.jpg" alt="Server racks with network cables" loading="lazy"><span class="pill">Strategy</span></div>
             <p class="post__meta">Feb 14, 2026 · 7 min read</p>
             <h3>How to Calculate the ROI of AI Automation</h3>
@@ -773,7 +773,7 @@
     <!-- ===== Blog Section End ===== -->
 
     <!-- ===== Big Marquee Start ===== -->
-    <a class="big-marquee" href="contact.html" aria-label="Book a free strategy call">
+    <a class="big-marquee" href="contact_us.php" aria-label="Book a free strategy call">
       <span class="marquee" aria-hidden="true">
         <span class="marquee__track"><span>Let's automate your business</span><i class="ic ic-star-shine-bold"></i><span>Let's Connect!</span><i class="ic ic-star-shine-bold"></i></span>
         <span class="marquee__track"><span>Let's automate your business</span><i class="ic ic-star-shine-bold"></i><span>Let's Connect!</span><i class="ic ic-star-shine-bold"></i></span>

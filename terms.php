@@ -6,11 +6,11 @@
       <div class="pb2__frame">
         <span class="pb2__word" aria-hidden="true">TERMS</span>
         <div class="pb2__text">
-          <ol class="pbanner__crumbs reveal"><li><a href="index.html">Home</a></li><li aria-current="page">Terms of Service</li></ol>
+          <ol class="pbanner__crumbs reveal"><li><a href="index.php">Home</a></li><li aria-current="page">Terms of Service</li></ol>
           <h1 class="reveal d-1">Terms of <span class="serif scribble">Service<svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M14 42 C 8 14, 186 4, 192 34 C 198 62, 36 72, 12 46 C 2 34, 44 12, 124 10"/></svg></span></h1>
-          <p class="pb2__lead reveal d-2">The rules for working with Automara, kept as short and clear as we could make them.</p>
+          <p class="pb2__lead reveal d-2">Clear and transparent terms for using SaveHours products, services and digital solutions.</p>
           <ul class="legal__meta reveal d-3">
-            <li><i class="ic ic-calendar-linear" aria-hidden="true"></i>Updated March 1, 2026</li>
+            <li><i class="ic ic-calendar-linear" aria-hidden="true"></i>Updated 22 December 2026</li>
             <li><i class="ic ic-clock-circle-linear" aria-hidden="true"></i>5 min read</li>
           </ul>
         </div>
@@ -28,18 +28,18 @@
           </div>
           <article class="legal-sum__card reveal d-1">
             <span class="legal-sum__ico"><i class="ic ic-code-square-linear" aria-hidden="true"></i></span>
-            <h3>You own what we build</h3>
-            <p>Once paid, the workflows and code we make for you are yours.</p>
+            <h3>Clear ownership</h3>
+            <p>Ownership and licensing arrangements are agreed before your project begins.</p>
           </article>
           <article class="legal-sum__card legal-sum__card--dark reveal d-2">
             <span class="legal-sum__ico"><i class="ic ic-shield-check-linear" aria-hidden="true"></i></span>
-            <h3>30-day money-back</h3>
-            <p>Not happy in the first 30 days? You get a full refund.</p>
+            <h3>Transparent pricing</h3>
+            <p>Project costs, deliverables and payment terms are clearly communicated.</p>
           </article>
           <article class="legal-sum__card reveal d-3">
             <span class="legal-sum__ico"><i class="ic ic-close-circle-linear" aria-hidden="true"></i></span>
-            <h3>Cancel any month</h3>
-            <p>No long lock-ins. Give 30 days’ notice and you are free to go.</p>
+            <h3>Flexible agreements</h3>
+            <p>Service agreements are tailored to your requirements and business needs.</p>
           </article>
         </div>
       </div>
@@ -52,8 +52,8 @@
         <div class="legal">
           <aside class="legal__side">
             <nav class="legal__tabs" aria-label="Legal pages">
-              <a href="privacy.html">Privacy</a>
-              <a class="is-active" href="terms.html" aria-current="page">Terms</a>
+              <a href="privacy.php">Privacy</a>
+              <a class="is-active" href="terms.php" aria-current="page">Terms</a>
             </nav>
             <nav class="legal__toc" aria-label="On this page" data-toc>
               <b>On this page</b>
@@ -61,8 +61,8 @@
               <a href="#services">Our services</a>
               <a href="#payment">Fees and payment</a>
               <a href="#ownership">Who owns what</a>
-              <a href="#your-part">Your part</a>
-              <a href="#guarantee">Our guarantee</a>
+              <a href="#your-part">Your responsibilities</a>
+              <a href="#guarantee">Service commitments</a>
               <a href="#liability">Limits of liability</a>
               <a href="#ending">Ending the agreement</a>
               <a href="#law">Governing law</a>
@@ -72,50 +72,79 @@
           <article class="legal__body">
             <section id="agreement">
               <h2><span>01</span>The agreement</h2>
-              <p>These terms apply when you use our website or buy services from Automara LLC. By signing a proposal or paying an invoice, you agree to them. If a signed proposal says something different, the proposal wins.</p>
+              <p>These Terms of Service apply to the use of the SaveHours UK LTD website and provide general information about our products and services.</p>
+              <p>Submitting an enquiry or requesting a consultation does not create an obligation to purchase our services. Commercial projects are subject to an agreed proposal, quotation or service agreement.</p>
+              <p>Individual products and services may have additional terms. Where a separately agreed contract differs from these general terms, that contract will take precedence, subject to applicable law.</p>
             </section>
             <section id="services">
               <h2><span>02</span>Our services</h2>
-              <p>We design, build and run AI agents and automations. Each project has a written scope that lists what we will deliver, by when, and how we will measure success. Changes to the scope are agreed in writing before work starts.</p>
+              <p>SaveHours UK LTD provides technology solutions designed to save time, simplify everyday tasks and support business growth.</p>
+              <ul class="legal__list">
+                <li><b>AI &amp; Automation:</b> Artificial intelligence solutions, workflow automation, AI chatbots and voice assistants.</li>
+                <li><b>Software Development:</b> Custom software, website development, mobile applications and API integrations.</li>
+                <li><b>Cybersecurity:</b> Security assessments, system protection and cybersecurity solutions within an agreed scope.</li>
+                <li><b>CRM &amp; ERP Solutions:</b> Business management systems, customer relationship management and operational integrations.</li>
+                <li><b>Digital Products:</b> Software applications and online tools designed for individuals and businesses.</li>
+              </ul>
+              <p>Project requirements, deliverables, timescales and support arrangements will be agreed before work begins. Any additional requirements or changes to the project scope must be agreed in writing.</p>
             </section>
             <section id="payment">
               <h2><span>03</span>Fees and payment</h2>
               <ul class="legal__list">
-                <li><b>Monthly plans</b> are billed at the start of each month.</li>
-                <li><b>Yearly plans</b> are billed up front and include a 20% discount.</li>
-                <li><b>Invoices</b> are due within 14 days. Late invoices may pause work after a written reminder.</li>
+                <li><b>Project fees</b> are determined by the agreed scope, complexity and requirements of each project.</li>
+                <li><b>Payment schedules</b> may include an initial deposit, milestone payments or recurring subscription fees, as agreed.</li>
+                <li><b>Invoices</b> must be paid within the payment period stated in the agreed contract or invoice.</li>
+                <li><b>Additional work</b> outside the agreed scope may incur extra charges, subject to prior approval.</li>
+                <li><b>Third-party costs</b> such as hosting, software licences and API usage will be identified where applicable.</li>
+                <li><b>Taxes</b> including VAT will be applied where legally required. Consumer prices will include applicable taxes and unavoidable charges.</li>
               </ul>
             </section>
             <section id="ownership">
               <h2><span>04</span>Who owns what</h2>
               <div class="legal__note">
                 <i class="ic ic-code-square-linear" aria-hidden="true"></i>
-                <p><b>Once paid in full, you own the workflows, prompts and code we build for you.</b> We keep the right to reuse general know-how and our own internal tools, never your data or anything confidential.</p>
+                <p><b>Clear intellectual property arrangements.</b> Ownership of custom-developed software, source code, designs and other project deliverables will be defined in the relevant written agreement.</p>
               </div>
+              <p>SaveHours retains ownership of its existing software, proprietary products, reusable components, frameworks, tools, branding and general technical knowledge, unless otherwise agreed in writing.</p>
+              <p>Clients retain their rights in the information, materials and intellectual property they provide. Third-party software and open-source components remain subject to their respective licence conditions.</p>
+              <p>Content, branding and materials published on the SaveHours website may not be reproduced or commercially distributed without appropriate permission, except where permitted by law.</p>
             </section>
             <section id="your-part">
-              <h2><span>05</span>Your part</h2>
-              <p>You give us the access and information we need, and you make sure you have the right to share any data with us. You agree not to use our agents for anything illegal, harmful or misleading.</p>
+              <h2><span>05</span>Your responsibilities</h2>
+              <p>Clients are responsible for providing accurate information, timely feedback and authorised access to the systems and resources necessary to complete agreed work.</p>
+              <p>You must ensure that you have the necessary permissions to share information, data and materials with us.</p>
+              <p>Our website, products and services must not be used for unlawful activities, unauthorised access, fraud, harassment, distribution of malicious software or infringement of third-party rights.</p>
+              <p>Users should review AI-generated outputs before relying on them for important business, financial or personal decisions.</p>
             </section>
             <section id="guarantee">
-              <h2><span>06</span>Our guarantee</h2>
-              <p>If you are not happy with the time and costs saved within your first 30 days, tell us and we refund your first payment in full. On yearly plans, if we miss the results agreed in your proposal within 90 days, we keep working at no extra cost until we hit them.</p>
+              <h2><span>06</span>Service commitments</h2>
+              <p>We are committed to providing professional technology solutions with reasonable care and skill, in accordance with agreed project requirements.</p>
+              <p>While our solutions are designed to improve efficiency, productivity and business operations, specific financial returns, cost savings, performance improvements or business outcomes cannot be guaranteed unless expressly agreed in writing.</p>
+              <p>Maintenance, warranties, technical support and service availability commitments will be defined in the applicable service agreement. Nothing in these terms limits your statutory consumer rights.</p>
             </section>
             <section id="liability">
               <h2><span>07</span>Limits of liability</h2>
-              <p>We work hard to make our agents reliable, but no software is perfect. Our total liability is limited to the fees you paid in the 12 months before a claim. We are not liable for indirect losses such as lost profits.</p>
+              <p>Technology systems, software and third-party platforms may experience interruptions, errors or unexpected changes. SaveHours takes reasonable steps to minimise these risks when delivering its services.</p>
+              <p>Any applicable limitations of liability for commercial projects will be defined within the relevant service agreement, subject to applicable law.</p>
+              <p>Nothing in these terms excludes liability for fraud, death or personal injury caused by negligence, or any other liability that cannot lawfully be excluded or restricted.</p>
+              <p>If you are a consumer, your statutory rights under applicable UK consumer protection legislation remain unaffected.</p>
             </section>
             <section id="ending">
               <h2><span>08</span>Ending the agreement</h2>
-              <p>Either side can end a monthly plan with 30 days’ written notice. When we part ways, we hand over your code, documentation and data, then delete our copies within 30 days.</p>
+              <p>Cancellation, termination, refunds and notice periods will be governed by the terms of the relevant project, subscription or service agreement.</p>
+              <p>Where an agreement ends, outstanding payments, completed deliverables, account access and the return or deletion of information will be handled in accordance with the agreed contract and applicable law.</p>
+              <p>Consumers may have a statutory 14-day cancellation period for qualifying distance contracts, subject to applicable conditions and exceptions. Any applicable cancellation arrangements will be communicated before purchase.</p>
+              <p>Personal information will be handled in accordance with our <a href="privacy.php">Privacy Policy</a>.</p>
             </section>
             <section id="law">
               <h2><span>09</span>Governing law</h2>
-              <p>These terms are governed by the laws of the State of California. Questions about these terms? We are happy to explain anything.</p>
+              <p>These website terms are governed by the law of the United Kingdom jurisdiction in which SaveHours UK LTD has its registered office. Individual commercial agreements may specify their applicable governing law and jurisdiction.</p>
+              <p>Where you are a consumer, nothing in these terms prevents you from exercising the mandatory legal protections available to you.</p>
+              <p>We aim to resolve concerns professionally and fairly. If you have any questions regarding these Terms of Service, please contact us.</p>
               <div class="legal__contact">
-                <span class="person__av av-a" aria-hidden="true">JC</span>
-                <div><b>James Carter</b><span>Legal &amp; Contracts</span></div>
-                <a class="btn-x btn-x--accent" href="mailto:legal@automara.com">legal@automara.com<span class="btn-x__icon"><i class="ic ic-letter-linear" aria-hidden="true"></i></span></a>
+                <span class="person__av av-a" aria-hidden="true">SH</span>
+                <div><b>SaveHours UK LTD</b><span>Legal &amp; Business Enquiries</span></div>
+                <a class="btn-x btn-x--accent" href="mailto:contact@savehours.co.uk">contact@savehours.co.uk<span class="btn-x__icon"><i class="ic ic-letter-linear" aria-hidden="true"></i></span></a>
               </div>
             </section>
           </article>
