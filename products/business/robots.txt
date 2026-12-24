@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://business.savehours.co.uk/sitemap.xml
